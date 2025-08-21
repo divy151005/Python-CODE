@@ -1,0 +1,6 @@
+a=int(input("Enter Integer"))
+b=input("Enter String")
+c=float(input("Enter Float"))
+print(a)
+print(b)
+print(c)
